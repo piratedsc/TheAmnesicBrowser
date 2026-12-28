@@ -1,0 +1,37 @@
+{
+  "policies": {
+    "DisableAppUpdate": true,
+    "DisableSystemAddonUpdate": true,
+    "DisableTelemetry": true,
+    "DisableFirefoxStudies": true,
+    "DisableFirefoxAccounts": true,
+    "DisableDefaultBrowserAgent": true,
+    "DisableProfileImport": true,
+    "DisableFormHistory": true,
+    "DontCheckDefaultBrowser": true,
+    "NoDefaultBookmarks": true,
+    "OfferToSaveLogins": false,
+    "PasswordManagerEnabled": false,
+    "SkipTermsOfUse": true,
+    "OverrideFirstRunPage": "",
+    "OverridePostUpdatePage": "",
+    "CaptivePortal": false,
+    "SearchSuggestEnabled": false,
+    "GenerativeAI": { "Enabled": false },
+    "BlockAboutAddons": true,
+    "ExtensionSettings": {
+      "*": { "allowed_types": ["locale", "dictionary"] },
+      "uBlock0@raymondhill.net": { "installation_mode": "allowed", "private_browsing": true }
+    },
+    "3rdparty": {
+      "Extensions": { "uBlock0@raymondhill.net": { "userSettings": [["contextMenuEnabled", "false"]], "advancedSettings": [["assetFetchTimeout", "5"], ["selfieDelayInSeconds", "5"]] } }
+    },
+    "SearchEngines": {
+      "Default": "Startpage",
+      "Add": [
+        { "Name": "Yahoo", "URLTemplate": "https://search.yahoo.com/search?p={searchTerms}", "Method": "GET", "Alias": "@yahoo", "IconURL": "engines/yahoo.png" }
+      ],
+      "Remove": ["Bing", "eBay", "Amazon", "Amazon.fr", "Ecosia", "Perplexity", "Wikipedia (fr)", "Wikipédia (fr)"]
+    }
+  }
+}

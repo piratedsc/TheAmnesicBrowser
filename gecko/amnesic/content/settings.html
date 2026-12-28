@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<meta name="color-scheme" content="dark" />
+<title>Réglages</title>
+<link rel="icon" href="chrome://amnesic/content/logo-small.png" />
+<link rel="stylesheet" href="chrome://amnesic/content/page.css" />
+</head>
+<body>
+  <header>
+    <img src="chrome://amnesic/content/logo-small.png" alt="" />
+    <h1>The Amnesic Browser</h1>
+  </header>
+  <main>
+    <p class="lead" data-t="setLead"></p>
+    <div id="groups"></div>
+    <h2 data-t="allPrefs"></h2>
+    <div class="field">
+      <input type="search" id="query" />
+      <button class="button plain" type="button" id="changed" data-t="onlyChanged"></button>
+    </div>
+    <p class="status" id="status" role="status"></p>
+    <div class="list prefs" id="prefs" hidden></div>
+    <p><button class="button plain" type="button" id="native" data-t="openNative"></button></p>
+  </main>
+  <script src="chrome://amnesic/content/page.js"></script>
+  <script src="chrome://amnesic/content/settings.js"></script>
+</body>
+</html>

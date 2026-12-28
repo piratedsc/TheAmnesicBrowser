@@ -1,0 +1,28 @@
+THE AMNESIC BROWSER
+
+Avec l'installateur : menu Démarrer > The Amnesic Browser 2. Pour l'enlever : Paramètres de Windows > Applications.
+Sans installateur : double-clic sur TheAmnesicBrowser.exe. Garder le dossier "engine" à côté.
+Pour démarrer directement avec Tor : raccourci « (Tor) », ou double-clic sur TheAmnesicBrowser-Tor.exe.
+
+Moteur : Gecko (Firefox ESR 153.9.0). Bloqueur de pubs : uBlock Origin, intégré. Tor 16.0.4.
+Réglages : bouton en haut à droite. Ils reviennent à zéro à chaque lancement.
+
+Ce qui reste en mémoire vive : historique, cookies, cache, données des sites, recherches.
+Ce qui touche le disque : un dossier de session (réglages du moteur et bloqueur, rien de ta navigation) dans
+%TEMP%\TheAmnesicBrowser. Il est écrasé puis supprimé à la fermeture, ou au lancement suivant après un plantage.
+Hors de portée : fichiers que tu télécharges, fichier d'échange de Windows, journaux de Windows et du pilote
+graphique, qui peuvent montrer que le programme a été lancé.
+
+Tor : Réglages > "Passer par Tor". Les sites ne voient plus ton adresse IP. Si Tor s'arrête, plus rien ne se charge,
+pour ne pas la montrer. "Nouvelle identité" ferme les onglets, efface les cookies et change d'adresse.
+Avec Tor : plus lent, plus de captchas, et YouTube demande souvent un compte pour lire. Seul ce navigateur passe par Tor, pas le reste du PC.
+Ton fournisseur Internet voit que tu utilises Tor, mais pas quels sites. Si tu te connectes à un compte, le site
+sait que c'est toi. Sans Tor, les sites voient ton adresse IP.
+Pour un risque grave, utilise plutôt Tor Browser (torproject.org).
+Netflix, Disney+, Prime Video : couper "Bloquer les vidéos protégées (DRM)" dans les réglages.
+Appels vidéo : couper "Bloquer WebRTC".
+Si un Wi-Fi public (hôtel, gare) ne s'ouvre pas : couper "DNS chiffré" le temps de se connecter.
+
+Mises à jour : pas automatiques. Il faut refaire le moteur environ une fois par mois pour rester protégé.
+
+Licences : Firefox (MPL-2.0), uBlock Origin (GPL-3.0), Tor (engine\tor\LICENSE.txt). "Firefox" est une marque de Mozilla.

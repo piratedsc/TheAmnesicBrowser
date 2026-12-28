@@ -1,0 +1,45 @@
+/* Our interface (ui/) covers Firefox's toolbars: title bar 32px + tabs 36px + toolbar 48px.
+   The toolbars keep the same place underneath, so that menus and prompts open where expected. */
+
+:root { min-width: 720px !important; min-height: 480px !important; background: #0c0b10 !important; }
+
+#navigator-toolbox {
+  position: relative !important;
+  z-index: 10 !important;
+  height: 116px !important;
+  min-height: 116px !important;
+  max-height: 116px !important;
+  border: 0 !important;
+  background: #0c0b10 !important;
+}
+#toolbar-menubar, #PersonalToolbar { display: none !important; }
+#TabsToolbar { height: 68px !important; min-height: 0 !important; overflow: hidden !important; }
+#nav-bar { height: 48px !important; min-height: 0 !important; overflow: hidden !important; }
+/* Firefox draws its address bar above everything else. */
+#urlbar { opacity: 0 !important; pointer-events: none !important; }
+/* The built-in ad blocker needs no button: it is switched in about:reglages. */
+#unified-extensions-button, .webextension-browser-action { display: none !important; }
+
+#amnesic-ui { position: absolute !important; inset: 0 0 auto 0; height: 116px; z-index: 1; }
+#amnesic-ui > * { flex: 1; min-width: 0; height: 100%; }
+#amnesic-ui[covers] { height: 100vh; }
+
+#browser, #tabbrowser-tabbox, #tabbrowser-tabpanels { background: #0c0b10 !important; border: 0 !important; outline: 0 !important; box-shadow: none !important; }
+
+/* Firefox's own menus, in the colours of our panels */
+:root {
+  --arrowpanel-background: #1a1624 !important;
+  --arrowpanel-color: #f0eaf6 !important;
+  --arrowpanel-border-color: #3d334c !important;
+  --arrowpanel-border-radius: 16px !important;
+  --panel-background-color: #1a1624 !important;
+  --panel-text-color: #f0eaf6 !important;
+  --panel-border-color: #3d334c !important;
+  --panel-separator-color: #2e2838 !important;
+  --button-hover-bgcolor: #32263f !important;
+  --color-accent-primary: #8a55bc !important;
+}
+
+/* Margins that hide the real window size from websites: same black as the rest. */
+:root { --tabpanel-background-color: #0c0b10 !important; }
+#tabbrowser-tabpanels, .browserStack { background-color: #0c0b10 !important; }
