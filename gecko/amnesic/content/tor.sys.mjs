@@ -30,7 +30,11 @@ const LOCKED = {
   "network.dns.blockDotOnion": false,
   "media.peerconnection.enabled": false, // UDP
   "privacy.resistFingerprinting": true,
-  "privacy.resistFingerprinting.letterboxing": true,
+};
+
+/** On by default while Tor is on, but still the user's choice in the settings. */
+const SUGGESTED = {
+  "privacy.resistFingerprinting.letterboxing": true, // margins that hide the window size
 };
 
 const { prefs } = Services;
@@ -261,6 +265,10 @@ class TorService {
       this.#saved.set(name, read(defaults, name));
       write(defaults, name, value);
       prefs.lockPref(name);
+    }
+    for (const [name, value] of Object.entries(SUGGESTED)) {
+      this.#saved.set(name, read(defaults, name));
+      write(defaults, name, value);
     }
   }
 

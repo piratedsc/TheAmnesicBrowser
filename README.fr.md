@@ -47,9 +47,9 @@ Réglages. On ne peut pas ajouter d'autres extensions.
 
 ## Anonymat et sécurité (`gecko/amnesic.cfg`)
 
-Actifs dès le départ : résistance à l'empreinte de Firefox (celle de Tor Browser : heure UTC, canvas brouillé, taille de
-fenêtre arrondie), WebRTC coupé, DNS chiffré Quad9 sans repli, HTTPS uniquement, cookies isolés par site, télémétrie
-coupée, DRM coupé. Sans Tor, l'adresse IP reste visible des sites.
+Actifs dès le départ : résistance à l'empreinte de Firefox (celle de Tor Browser : heure UTC, canvas brouillé),
+WebRTC coupé, DNS chiffré (Cloudflare) sans repli, HTTPS uniquement, cookies isolés par site, télémétrie coupée, DRM coupé.
+Les pages remplissent la fenêtre ; les marges qui cachent sa taille s'activent dans Réglages, ou toutes seules avec Tor. Sans Tor, l'adresse IP reste visible des sites.
 
 ## Tor (`gecko/amnesic/content/tor.sys.mjs`)
 

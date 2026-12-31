@@ -15,8 +15,8 @@ with its own interface and a small launcher written in Rust.
   pages stop loading instead of falling back to your real IP address. *New identity* closes tabs, clears site data and
   changes your address.
 - **Ad and tracker blocker:** uBlock Origin is included and on from the first page.
-- **Harder to fingerprint:** Firefox's fingerprinting resistance is on, with rounded window sizes. WebRTC is off.
-- **Safer connections:** HTTPS-only mode and encrypted DNS (Quad9). Mozilla telemetry is off.
+- **Harder to fingerprint:** Firefox's fingerprinting resistance is on and WebRTC is off. Pages fill the window; an optional switch, on by default with Tor, adds margins that hide the window size.
+- **Safer connections:** HTTPS-only mode and encrypted DNS (Cloudflare, under its privacy agreement with Mozilla). Mozilla telemetry is off.
 - **Simple settings:** a page of switches, plus a searchable list of every engine preference, like `about:config`.
 - **Seven interface languages:** English, French, Spanish, Russian, Arabic, Italian and German. The settings page is in
   English and French.

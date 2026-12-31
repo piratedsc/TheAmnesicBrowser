@@ -1,7 +1,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 [hidden] { display: none !important; }
 /* The interface lives in a shadow root of the browser window: #root stands for the page. */
-#root { position: relative; height: 100%; overflow: hidden; background: #0c0b10; -moz-window-dragging: no-drag; }
+#root { position: relative; height: 100%; overflow: hidden; background: #0c0b10; }
 #root { font: 12px 'Segoe UI', Tahoma, sans-serif; color: #f0eaf6; user-select: none; cursor: default; }
 button { font: inherit; color: inherit; background: transparent; border: 0; outline: 0; cursor: pointer; }
 svg { display: block; fill: none; stroke: currentColor; }
@@ -11,10 +11,15 @@ svg.round { stroke-linecap: round; stroke-linejoin: round; }
 /* Arabic mirrors the whole interface, icons included. */
 [dir="rtl"] svg { transform: scaleX(-1); }
 
+/* Where the mouse moves the window: title bar and empty part of the tab strip. In Gecko "no-drag" always wins over
+   "drag", wherever it is set: only the elements to click may have it, never one that contains the title bar. */
+#titlebar, #tabstrip { -moz-window-dragging: drag; }
+.winbtns, .tab, #newtab, #menu, #overlay { -moz-window-dragging: no-drag; }
+
 /* Title bar */
-#titlebar { -moz-window-dragging: drag; height: 32px; display: flex; align-items: center; padding-inline-start: 12px; background: #0c0b10; color: #6e627c; }
+#titlebar { height: 32px; display: flex; align-items: center; padding-inline-start: 12px; background: #0c0b10; color: #6e627c; }
 #titlebar img { width: 16px; height: 16px; margin-inline-end: 8px; }
-.winbtns { -moz-window-dragging: no-drag; margin-inline-start: auto; display: flex; }
+.winbtns { margin-inline-start: auto; display: flex; }
 .win { width: 46px; height: 32px; display: flex; align-items: center; justify-content: center; color: #a898b8; }
 .win:hover { background: #32263f; color: #fff; }
 .win:active { background: #6e3aa0; color: #fff; }

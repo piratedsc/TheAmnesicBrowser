@@ -15,6 +15,11 @@
 #toolbar-menubar, #PersonalToolbar { display: none !important; }
 #TabsToolbar { height: 68px !important; min-height: 0 !important; overflow: hidden !important; }
 #nav-bar { height: 48px !important; min-height: 0 !important; overflow: hidden !important; }
+/* Only our interface says where the window can be dragged (ui/style.css). */
+#navigator-toolbox, #TabsToolbar, #TabsToolbar *, #nav-bar, #nav-bar * { -moz-window-dragging: default !important; }
+/* Windows takes the place of Firefox's window buttons for ours: same 32px, not the whole height of its tab bar. */
+#TabsToolbar .titlebar-buttonbox-container { height: 32px !important; align-self: flex-start !important; }
+#TabsToolbar .titlebar-button { height: 32px !important; min-height: 0 !important; padding-block: 0 !important; }
 /* Firefox draws its address bar above everything else. */
 #urlbar { opacity: 0 !important; pointer-events: none !important; }
 /* The built-in ad blocker needs no button: it is switched in about:reglages. */
